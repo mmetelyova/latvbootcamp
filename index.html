@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>LA TV Bootcamp</title>
-<meta name="claude:search" content="Website for LA TV Bootcamp, an in-person educational program in Los Angeles for television, streaming and media professionals. Visitors read about executive sessions, production facility visits, topics and how to apply. Illustrated landing page with a soundstage and a painted sunset backdrop.">
+<meta name="claude:search" content="Website for LA TV Bootcamp, an in-person educational program in Los Angeles for television, streaming and media professionals. Visitors read about executive sessions, production facility visits, topics and how to apply. Large centered headlines, full-width illustrated sections and tiles with a soundstage and sunset theme.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="An in-person educational program in Los Angeles for television, streaming and media professionals.">
 <!-- Draft: remove the next line when the site is ready for search engines -->
@@ -16,172 +16,131 @@
 <meta property="og:image" content="https://latvbootcamp.com/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f04e37'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
 <style>
-:root{color-scheme:light;--ink:#211419;--red:#f04e37;--sky:#bfe3f0;--white:#fff;--g:max(5vw,18px,calc(50vw - 620px))}
+:root{color-scheme:light;--ink:#1d1719;--soft:#f5f5f7;--red:#cf3420;--sky:#cfe9f3;--mute:#5f5a5c}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{margin:0;background:var(--white);color:var(--ink);font:17px/1.55 Archivo,Helvetica,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,p,dl,dd,ul{margin:0}
-h1,h2{font-weight:750;font-stretch:112%;line-height:1.05;letter-spacing:-.015em;text-wrap:balance}
-h1{font-size:clamp(36px,4.4vw,56px)}
-h2{font-size:clamp(30px,3.6vw,46px)}
-h3{font-size:23px;line-height:1.2;font-weight:700}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.47 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,dl,dd{margin:0}
+h1,h2,h3{font-weight:650;letter-spacing:-.022em;line-height:1.07;text-wrap:balance}
+h1{font-size:clamp(46px,7vw,88px)}
+h2{font-size:clamp(34px,4.6vw,60px)}
+h3{font-size:clamp(28px,3vw,42px)}
 a{color:inherit}
-:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-.band{padding:clamp(48px,7vw,96px) var(--g)}
-.in{max-width:1240px;margin:auto}
-.dark{background:var(--ink);color:var(--white)}
-header{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;padding:14px var(--g)}
-header b{font-size:20px;font-stretch:112%;margin-right:auto}
-header a{text-decoration:none;padding:10px 0;min-height:44px}
-header a:hover{text-decoration:underline}
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}
-.hero>div{padding:32px 32px 56px var(--g)}
-.hero p{margin:22px 0 30px;font-size:19px;max-width:34em}
-.hero svg{display:block;width:100%;height:auto}
-.btn{display:inline-block;background:var(--red);color:var(--ink);font-weight:700;text-decoration:none;padding:14px 24px;border-radius:4px}
-.btn:hover{background:#ff6b55}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:44px}
-.three svg{display:block;width:100%;height:auto;margin-bottom:20px}
-.three p{margin-top:8px}
-.red{background:var(--red)}
-.sky{background:var(--sky)}
-.split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,80px)}
-.split>div>p{margin-top:18px;max-width:32em}
-dl>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:20px;padding:18px 0;border-top:2px solid var(--ink)}
-dl>div:last-child{border-bottom:2px solid var(--ink)}
-dt{font-weight:700;font-size:20px;line-height:1.3}
-footer{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;padding:32px var(--g)}
-@media(max-width:820px){.hero,.split{grid-template-columns:minmax(0,1fr)}.hero>div{padding:20px 18px 36px var(--g)}.three{grid-template-columns:minmax(0,1fr)}.three svg{max-width:420px}}
-@media(max-width:480px){dl>div{grid-template-columns:minmax(0,1fr);gap:4px}header b{width:100%}}
+svg{display:block}
+:focus-visible{outline:3px solid #2b7de9;outline-offset:3px}
+nav{position:sticky;top:0;z-index:5;background:rgb(255 255 255/.86);backdrop-filter:saturate(1.8) blur(18px);-webkit-backdrop-filter:saturate(1.8) blur(18px)}
+nav div{max-width:1040px;margin:auto;padding:0 20px;display:flex;justify-content:space-between;align-items:center;gap:8px 18px}
+nav a{font-size:14px;text-decoration:none;min-height:48px;display:flex;align-items:center;white-space:nowrap}
+nav a:hover{text-decoration:underline}
+nav .logo{font-weight:650;font-size:16px}
+.full,.tile{position:relative;overflow:hidden;display:flex;flex-direction:column;text-align:center;margin-bottom:12px}
+.txt{padding:clamp(44px,5vw,68px) 22px 0;position:relative}
+.txt p{font-size:clamp(19px,2vw,26px);line-height:1.25;margin:12px auto 0;max-width:30em;text-wrap:balance}
+.tile .txt{padding-top:48px}.tile .txt p{font-size:clamp(18px,1.6vw,21px);max-width:24em}
+.go{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+.btn,button{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:99px;border:1.5px solid var(--red);background:var(--red);color:#fff;font:inherit;font-weight:500;text-decoration:none;cursor:pointer}
+.btn:hover,button:hover{background:#b32a18;border-color:#b32a18}
+.btn.line{background:none;color:inherit;border-color:currentColor}.btn.line:hover{background:rgb(128 128 128/.2)}
+.full svg,.tile svg{width:100%;margin-top:auto;flex:none}
+.full svg{height:clamp(330px,38vw,620px)}.tile svg{height:auto}.full>svg{margin-top:28px}
+.dark{background:#1b1115;color:#fff}.soft{background:var(--soft)}.sky{background:var(--sky)}.coral{background:#f26a52}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 12px;margin-bottom:12px}
+.grid .tile{margin:0;min-height:580px}
+.sec{padding:clamp(64px,8vw,120px) max(22px,calc(50vw - 600px))}
+.sec>h2{text-align:center}.sec>p{text-align:center;font-size:clamp(18px,1.8vw,22px);margin:14px auto 0;max-width:34em;color:var(--mute);text-wrap:balance}
+.row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(22px,calc(50vw - 600px)) 20px;scroll-padding-inline:max(22px,calc(50vw - 600px));margin:44px calc(-1*max(22px,calc(50vw - 600px))) 0;scrollbar-width:thin}
+.card{flex:0 0 min(78vw,372px);scroll-snap-align:start;background:#fff;border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+.card svg{width:100%;height:auto}.card div{padding:26px 28px 32px}
+.card h3{font-size:26px}.card p{margin-top:8px}
+.apply{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:12px;margin-top:48px}
+.box{background:var(--soft);border-radius:26px;padding:clamp(24px,3.4vw,44px)}
+dl>div+div{margin-top:26px}dt{color:var(--mute)}dd{font-size:clamp(21px,2vw,26px);line-height:1.2;font-weight:600;letter-spacing:-.01em;margin-top:4px}
+.box>p{margin-top:32px}
+form{display:grid;gap:7px;align-content:start}label{font-weight:550;margin-top:10px}
+input,textarea{font:inherit;width:100%;min-height:52px;padding:13px 15px;border:1px solid #86808a;border-radius:13px;background:#fff;color:var(--ink)}
+textarea{resize:vertical}button{justify-self:start;margin-top:18px}
+.faq{max-width:820px;margin:44px auto 0}
+details{border-top:1px solid #c9c5c8}details:last-child{border-bottom:1px solid #c9c5c8}
+summary{font-size:21px;font-weight:600;letter-spacing:-.01em;padding:20px 0;cursor:pointer}details p{padding:0 0 22px}
+footer{background:var(--soft);color:var(--mute);font-size:14px;padding:26px max(22px,calc(50vw - 600px));display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.grid .tile{min-height:0}.tile svg{margin-top:28px}.apply{grid-template-columns:minmax(0,1fr)}nav div{overflow-x:auto}}
+@media(max-width:480px){.wide{display:none}nav div{padding:0 16px;gap:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.hero p.when{margin:-12px 0 26px;font-weight:700;font-size:22px}
-.more{display:inline-block;padding:14px 12px}
-.facts{margin-top:32px}.facts>div,.facts>div:last-child{border-color:#8d7c82}
-form{display:grid;gap:8px;align-content:start;background:var(--white);color:var(--ink);padding:clamp(20px,3vw,36px);border-radius:6px}
-label{font-weight:700;margin-top:10px}
-input,textarea{font:inherit;width:100%;min-height:48px;padding:11px 12px;border:2px solid #8d7c82;border-radius:4px;background:#fff;color:var(--ink)}
-textarea{resize:vertical}
-input:focus,textarea:focus{border-color:var(--ink)}
-button{font:inherit;border:0;cursor:pointer;margin-top:16px;justify-self:start}
-.lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end}
-.stage{display:block;width:100%;height:clamp(230px,30vw,370px);margin-top:40px}
-details{border-top:2px solid var(--ink)}details:last-child{border-bottom:2px solid var(--ink)}
-summary{font-weight:700;font-size:20px;line-height:1.3;padding:18px 0;cursor:pointer}
-details p{padding:0 0 20px;max-width:36em}
-@media(max-width:820px){.lead{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.wide{display:none}header{column-gap:22px}}
 </style>
 </head>
 <body>
-<div class="dark">
-<header><b>LA TV Bootcamp</b><a href="#program">Program</a><a class="wide" href="#audience">Who it's for</a><a href="#speakers">Speakers</a><a href="#faq">Questions</a><a href="#apply">Apply</a></header>
-<main class="hero">
-<div>
-<h1>Learn television where television is made</h1>
-<p>LA TV Bootcamp is an in-person educational program for television, streaming and media professionals. Meet industry executives, go inside real production facilities, and talk directly with the people shaping what the world watches.</p>
-<p class="when">January 2027, Los Angeles</p>
-<a class="btn" href="#apply">Apply</a> <a class="more" href="#program">See the program</a>
+<nav><div><a class="logo" href="#top">LA TV Bootcamp</a><a href="#program">Program</a><a class="wide" href="#audience">Who it's for</a><a class="wide" href="#speakers">Speakers</a><a href="#faq">Questions</a><a href="#apply">Apply</a></div></nav>
+<main id="top">
+<section class="full dark"><div class="txt"><h1>LA TV Bootcamp</h1><p>Learn television where television is made.<br>January 2027, Los Angeles.</p><div class="go"><a class="btn" href="#apply">Apply</a><a class="btn line" href="#program">See the program</a></div></div>
+<svg viewBox="0 0 1600 640" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A soundstage with a painted Los Angeles sunset, a studio camera and two chairs"><defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d93a3a"/><stop offset=".55" stop-color="#f7744f"/><stop offset="1" stop-color="#ffcf9f"/></linearGradient><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b3a40"/><stop offset="1" stop-color="#2a181d"/></linearGradient><clipPath id="bk"><path d="M330 70H1270V500H330z"/></clipPath><g id="palm"><path d="M-5 0C-2-70 4-130 0-200H8C14-130 10-70 9 0z"/><path d="M4-200C-20-232-58-228-76-190C-52-206-26-206 4-196C-30-196-52-172-54-140C-38-166-18-182 4-194C-2-176 2-154 14-138C14-160 12-180 6-194C28-184 46-166 54-140C58-172 38-194 8-197C38-206 62-204 84-186C68-226 30-234 6-201C10-224 0-240-18-248C-8-232-2-218 4-200z"/></g><g id="lamp"><path d="M-4-60H4V-20H-4z" fill="#7b6a70"/><path d="M-30-22H30L38 34H-38z" fill="#4a3840"/><path d="M8-22H30L38 34H12z" fill="#35262d"/><path d="M-44 34H44V44H-44z" fill="#fff2dc"/></g><g id="chair"><path d="M-46 0H46V30H-46zM-54 74H54V88H-54z" fill="#fff"/><path d="M-54-10H-46V154H-54zM46-10H54V154H46z" fill="#140c0f"/><path d="M-50 90L50 154M50 90L-50 154" stroke="#140c0f" stroke-width="7"/></g></defs>
+<path d="M0 500H1600V640H0z" fill="url(#fl)"/><path d="M330 500H1270L1420 640H180z" fill="#f7744f" opacity=".2"/>
+<path d="M0 22H1600V30H0z" fill="#57474d"/>
+<g clip-path="url(#bk)"><path d="M330 70H1270V500H330z" fill="url(#sun)"/><circle cx="800" cy="310" r="112" fill="#fff1d8"/>
+<path d="M330 380C440 310 560 330 660 362S860 318 980 352S1160 316 1270 344V500H330z" fill="#d6503f"/>
+<path d="M330 436C480 384 620 416 780 420S1080 392 1270 420V500H330z" fill="#96323f"/>
+<path d="M660 500V436H690V404H720V446H744V372H780V424H804V346H842V432H864V392H898V440H926V414H958V500z" fill="#642334"/>
+<g fill="#34141f"><use href="#palm" transform="translate(440 506) scale(1.62)"/><use href="#palm" transform="translate(566 506) scale(1.05)"/><use href="#palm" transform="translate(1092 506) scale(1.18)"/><use href="#palm" transform="translate(1196 506) scale(1.7)"/></g></g>
+<path d="M318 58H1282V500H1270V70H330V500H318z" fill="#c99a6b"/><path d="M318 130L240 500H256L318 210zM1282 130L1360 500H1344L1282 210z" fill="#80593d"/>
+<path d="M430 76L280 640H760L500 76z" fill="url(#beam)"/><path d="M1100 76L850 640H1330L1170 76z" fill="url(#beam)"/>
+<use href="#lamp" x="465" y="62"/><use href="#lamp" x="800" y="62"/><use href="#lamp" x="1135" y="62"/>
+<ellipse cx="1010" cy="592" rx="200" ry="30" fill="#cfe9f3"/><use href="#chair" x="945" y="440"/><use href="#chair" x="1078" y="440"/>
+<ellipse cx="640" cy="616" rx="130" ry="13" fill="#1b1115" opacity=".6"/><path d="M622 468H658V588H622z" fill="#8d7c82"/><path d="M644 468H658V588H644z" fill="#5f4f55"/><path d="M556 586H724L742 614H538z" fill="#120b0d"/>
+<path d="M548 348H716V466H548z" fill="#120b0d"/><path d="M548 348H716V366H548z" fill="#5f4f55"/><path d="M716 370H772L800 352V462L772 442H716z" fill="#33242a"/><path d="M792 358L800 352V462L792 456z" fill="#cfe9f3"/><path d="M566 304H664V348H566z" fill="#33242a"/><path d="M574 312H656V340H574z" fill="#cfe9f3"/><circle cx="696" cy="336" r="9" fill="#f04e37"/><path d="M554 432L492 492" stroke="#8d7c82" stroke-width="10" stroke-linecap="round"/></svg></section>
+<section class="full soft" id="inside"><div class="txt"><h2>Go inside real production facilities</h2><p>Behind-the-scenes access, so you see how shows are made.</p></div>
+<svg viewBox="0 0 1600 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A large soundstage with its doors open onto a lit set"><defs><linearGradient id="wl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e3dcda"/></linearGradient><linearGradient id="in" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7744f"/><stop offset="1" stop-color="#ffe3bd"/></linearGradient></defs>
+<path d="M0 470H1600V560H0z" fill="#cbc3c3"/>
+<g fill="#6d8f86"><use href="#palm" transform="translate(190 474) scale(1.5)"/><use href="#palm" transform="translate(1420 474) scale(1.7)"/></g>
+<path d="M330 190Q800-20 1270 190V470H330z" fill="url(#wl)"/><path d="M330 190Q800-20 1270 190V210Q800 0 330 210z" fill="#b9aeb0"/>
+<path d="M590 180H1010V470H590z" fill="#1b1115"/><path d="M610 196H990V470H610z" fill="url(#in)"/>
+<path d="M610 470L540 560H1100L990 470z" fill="#ffe3bd"/>
+<path d="M700 196V240M800 196V232M900 196V240" stroke="#1b1115" stroke-width="6"/><path d="M678 240H722L730 268H670zM778 232H822L830 260H770zM878 240H922L930 268H870z" fill="#1b1115"/>
+<path d="M646 470V330H780V470H770V340H656V470zM656 340H770V430H656z" fill="#96323f"/><circle cx="713" cy="392" r="22" fill="#ffe3bd"/>
+<g fill="#1b1115"><path d="M850 380H910V420H850zM910 390L934 380V420L910 410zM874 420H886L912 470H900L880 432L860 470H848z"/><circle cx="836" cy="372" r="13"/><path d="M820 390Q836 380 852 390V430H846V470H826V430H820z"/></g>
+<path d="M590 180H640V470H590zM960 180H1010V470H960z" fill="#cf3420"/><path d="M604 180H608V470H604zM992 180H996V470H992z" fill="#a32616"/>
+<path d="M1060 250H1130V300H1060z" fill="#1b1115"/><circle cx="1095" cy="275" r="13" fill="#f04e37"/>
+<path d="M420 250H530V330H420zM1150 340H1220V470H1150z" fill="#d5cccb"/><path d="M1290 420H1400L1420 450V486H1280V450zM1300 380H1400V388H1300zM1304 388H1310V420H1304zM1390 388H1396V420H1390z" fill="#fff"/><path d="M1280 462H1420V486H1280z" fill="#cf3420"/><g fill="#1b1115"><circle cx="1308" cy="488" r="15"/><circle cx="1394" cy="488" r="15"/></g></svg></section>
+<div class="grid">
+<section class="tile coral"><div class="txt"><h3>Sessions with industry executives</h3><p>Exclusive, in person, and about how television and streaming really work.</p></div><svg viewBox="0 0 720 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 320H720V400H0z" fill="#c94635"/><ellipse cx="360" cy="342" rx="300" ry="36" fill="#96323f"/>
+<g id="arm"><path d="M110 150Q110 110 150 110H240Q280 110 280 150V260H110z" fill="#fff"/><path d="M110 220H280V290H110z" fill="#f3e9e4"/><path d="M90 200Q90 184 108 184T128 200V310H90zM262 200Q262 184 280 184T300 200V310H262z" fill="#cfe9f3"/><path d="M110 282H280V312H110z" fill="#cfe9f3"/><path d="M102 310H112V342H102zM278 310H288V342H278z" fill="#1b1115"/></g><use href="#arm" x="330"/>
+<path d="M326 250H394V258H326zM356 258H364V338H356z" fill="#1b1115"/><path d="M336 220H352V250H336z" fill="#fff"/><path d="M368 220H384V250H368z" fill="#fff"/></svg></section>
+<section class="tile sky"><div class="txt"><h3>Direct conversations</h3><p>Talk with the people shaping the content audiences watch around the world.</p></div><svg viewBox="0 0 720 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M60 400Q60 280 190 280T320 400z" fill="#cf3420"/><path d="M166 240H214V290Q190 312 166 290z" fill="#a8694e"/><ellipse cx="190" cy="204" rx="50" ry="60" fill="#c98a68"/><path d="M134 206Q128 130 196 132Q252 134 246 190Q206 190 176 170Q160 190 150 224z" fill="#34141f"/>
+<path d="M400 400Q400 280 530 280T660 400z" fill="#1b1115"/><path d="M506 240H554V290Q530 312 506 290z" fill="#6b4030"/><ellipse cx="530" cy="204" rx="50" ry="60" fill="#8a5540"/><path d="M476 196Q470 130 530 130T584 196Q586 250 600 280Q570 280 568 180Q530 178 502 172Q490 250 462 280Q474 250 476 196z" fill="#140c0f"/>
+<path d="M232 20H430Q450 20 450 40V104Q450 124 430 124H300L262 158V124H232Q212 124 212 104V40Q212 20 232 20z" fill="#fff"/><path d="M240 48H420V58H240zM240 76H360V86H240z" fill="#1b1115"/></svg></section>
+<section class="tile dark" id="speakers"><div class="txt"><h3>Meet the speakers</h3><p>Names will be announced here.</p></div><svg viewBox="0 0 720 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 320H720V400H0z" fill="#4a2a31"/><path d="M0 12H720V20H0z" fill="#57474d"/><path d="M116 60H164L240 356H40z" fill="url(#beam)"/><use href="#lamp" transform="translate(140 46) scale(.62)"/><ellipse cx="140" cy="356" rx="96" ry="15" fill="#f04e37"/><use href="#chair" x="140" y="204"/><path d="M336 60H384L460 356H260z" fill="url(#beam)"/><use href="#lamp" transform="translate(360 46) scale(.62)"/><ellipse cx="360" cy="356" rx="96" ry="15" fill="#cfe9f3"/><use href="#chair" x="360" y="204"/><path d="M556 60H604L680 356H480z" fill="url(#beam)"/><use href="#lamp" transform="translate(580 46) scale(.62)"/><ellipse cx="580" cy="356" rx="96" ry="15" fill="#f04e37"/><use href="#chair" x="580" y="204"/></svg></section>
+<section class="tile soft" id="audience"><div class="txt"><h3>Made for people who work in media</h3><p>An educational program for television, streaming and media professionals.</p></div><svg viewBox="0 0 720 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><ellipse cx="360" cy="372" rx="310" ry="14" fill="#d9d5d8"/><rect x="130" y="40" width="430" height="268" rx="12" fill="#1b1115"/><svg x="142" y="52" width="406" height="244" viewBox="520 90 560 400" preserveAspectRatio="xMidYMid slice"><path d="M330 70H1270V500H330z" fill="url(#sun)"/><circle cx="800" cy="310" r="112" fill="#fff1d8"/><path d="M330 380C440 310 560 330 660 362S860 318 980 352S1160 316 1270 344V500H330z" fill="#d6503f"/><path d="M330 436C480 384 620 416 780 420S1080 392 1270 420V500H330z" fill="#96323f"/><g fill="#34141f"><use href="#palm" transform="translate(620 506) scale(1.5)"/><use href="#palm" transform="translate(1000 506) scale(1.2)"/></g></svg><path d="M316 308H374L384 364H306zM270 360H420V372H270z" fill="#3a2b31"/><rect x="420" y="196" width="236" height="156" rx="10" fill="#3a2b31"/><svg x="429" y="205" width="218" height="138" viewBox="520 90 560 400" preserveAspectRatio="xMidYMid slice"><path d="M330 70H1270V500H330z" fill="url(#sun)"/><circle cx="800" cy="310" r="112" fill="#fff1d8"/><path d="M330 380C440 310 560 330 660 362S860 318 980 352S1160 316 1270 344V500H330z" fill="#d6503f"/><path d="M330 436C480 384 620 416 780 420S1080 392 1270 420V500H330z" fill="#96323f"/><g fill="#34141f"><use href="#palm" transform="translate(620 506) scale(1.5)"/><use href="#palm" transform="translate(1000 506) scale(1.2)"/></g></svg><path d="M392 352H684L672 372H404z" fill="#b5adb1"/><rect x="66" y="206" width="88" height="168" rx="16" fill="#1b1115"/><svg x="73" y="213" width="74" height="154" viewBox="520 90 560 400" preserveAspectRatio="xMidYMid slice"><path d="M330 70H1270V500H330z" fill="url(#sun)"/><circle cx="800" cy="310" r="112" fill="#fff1d8"/><path d="M330 380C440 310 560 330 660 362S860 318 980 352S1160 316 1270 344V500H330z" fill="#d6503f"/><path d="M330 436C480 384 620 416 780 420S1080 392 1270 420V500H330z" fill="#96323f"/><g fill="#34141f"><use href="#palm" transform="translate(620 506) scale(1.5)"/><use href="#palm" transform="translate(1000 506) scale(1.2)"/></g></svg></svg></section>
 </div>
-<svg viewBox="0 0 900 700" role="img" aria-label="A soundstage with a painted Los Angeles sunset backdrop, a studio camera, lights and two chairs">
-<defs>
-<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f04e37"/><stop offset="1" stop-color="#ffc79b"/></linearGradient>
-<linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<clipPath id="c"><path d="M130 110H900V520H130z"/></clipPath>
-<g id="palm"><path d="M-5 0C-2-70 4-130 0-200H8C14-130 10-70 9 0z"/><path d="M4-200C-20-232-58-228-76-190C-52-206-26-206 4-196C-30-196-52-172-54-140C-38-166-18-182 4-194C-2-176 2-154 14-138C14-160 12-180 6-194C28-184 46-166 54-140C58-172 38-194 8-197C38-206 62-204 84-186C68-226 30-234 6-201C10-224 0-240-18-248C-8-232-2-218 4-200z"/></g>
-<g id="lamp"><path d="M-4-60H4V-20H-4z" fill="#7b6a70"/><path d="M-30-22H30L38 34H-38z" fill="#4a3840"/><path d="M8-22H30L38 34H12z" fill="#35262d"/><path d="M-44 34H44V44H-44z" fill="#fff2dc"/></g>
-</defs>
-<path d="M0 0H900V700H0z" fill="#2d1c23"/>
-<path d="M0 520H900V700H0z" fill="#5a3d42"/>
-<path d="M0 520H900V528H0z" fill="#170d11"/>
-<g clip-path="url(#c)">
-<path d="M130 110H900V520H130z" fill="url(#s)"/>
-<circle cx="590" cy="330" r="92" fill="#fff0d6"/>
-<path d="M130 400C220 330 300 350 380 380S560 330 660 372S820 340 900 362V520H130z" fill="#d9543f"/>
-<path d="M130 452C260 402 340 432 470 436S720 408 900 436V520H130z" fill="#9c3540"/>
-<path d="M430 520V450H458V420H486V462H506V392H540V440H562V372H598V450H618V408H650V456H676V430H706V520z" fill="#6e2736"/>
-<g fill="#3a1722"><use href="#palm" transform="translate(222 525) scale(1.5)"/><use href="#palm" transform="translate(330 525) scale(1.02)"/><use href="#palm" transform="translate(812 525) scale(1.66)"/></g>
-</g>
-<path d="M118 100H900V112H132V520H118z" fill="#c99a6b"/>
-<path d="M118 170L52 520H66L118 246z" fill="#8f6746"/>
-<path d="M0 36H900V46H0z" fill="#7b6a70"/>
-<path d="M200 80L20 700H470L280 80z" fill="url(#b)"/><path d="M700 80L520 700H900V400L782 80z" fill="url(#b)"/>
-<use href="#lamp" x="240" y="86"/><use href="#lamp" x="490" y="86"/><use href="#lamp" x="742" y="86"/>
-<ellipse cx="655" cy="630" rx="235" ry="42" fill="#bfe3f0"/>
-<g id="ch"><path d="M560 512H652V530H560z" fill="#fff"/><path d="M552 566H660V580H552z" fill="#fff"/><path d="M552 502H560V640H552zM652 502H660V640H652z" fill="#211419"/><path d="M556 580L656 640M656 580L556 640" stroke="#211419" stroke-width="7"/></g>
-<use href="#ch" x="140"/>
-<g><ellipse cx="290" cy="672" rx="130" ry="14" fill="#38242a"/>
-<path d="M272 520H308V640H272z" fill="#8d7c82"/><path d="M294 520H308V640H294z" fill="#5f4f55"/>
-<path d="M196 640H384L400 668H180z" fill="#17100f"/>
-<path d="M190 396H366V516H190z" fill="#17100f"/><path d="M190 396H366V414H190z" fill="#5f4f55"/>
-<path d="M366 420H424L454 402V510L424 492H366z" fill="#33242a"/><path d="M446 408L454 402V510L446 504z" fill="#bfe3f0"/>
-<path d="M206 352H306V396H206z" fill="#33242a"/><path d="M214 360H298V388H214z" fill="#bfe3f0"/>
-<circle cx="344" cy="384" r="9" fill="#f04e37"/><path d="M196 480L132 540" stroke="#8d7c82" stroke-width="10" stroke-linecap="round"/></g>
-</svg>
-</main>
-</div>
-
-<section class="band" id="program"><div class="in">
-<h2>Three ways inside the industry</h2>
-<div class="three">
-<article><svg viewBox="0 0 360 230" aria-hidden="true"><path d="M0 0H360V230H0z" fill="#f04e37"/><path d="M0 176H360V230H0z" fill="#9c3540"/><g fill="#fff"><path d="M56 92Q56 78 70 78H128Q142 78 142 92V150H56zM218 92Q218 78 232 78H290Q304 78 304 92V150H218z"/></g><path d="M46 126H152V166H46zM208 126H314V166H208z" fill="#bfe3f0"/><path d="M54 166H62V198H54zM136 166H144V198H136zM216 166H224V198H216zM298 166H306V198H298z" fill="#211419"/><path d="M162 142H198V150H162zM177 150H183V198H177z" fill="#211419"/><path d="M172 124H188V142H172z" fill="#fff"/></svg>
-<h3>Sessions with industry executives</h3><p>Exclusive sessions where executives share how decisions get made in television and streaming.</p></article>
-<article><svg viewBox="0 0 360 230" aria-hidden="true"><path d="M0 0H360V230H0z" fill="#bfe3f0"/><path d="M30 60Q180 0 330 60V200H30z" fill="#fff"/><path d="M238 40Q290 46 330 60V200H238z" fill="#dcebf0"/><path d="M0 200H360V230H0z" fill="#8f7a7f"/><path d="M106 88H254V200H106z" fill="#211419"/><path d="M106 88H164V200H106z" fill="#f04e37"/><path d="M164 200L190 230H330L254 200z" fill="#fff0d6"/><path d="M200 200V150H232V200zM206 128H226V150H206z" fill="#fff0d6"/><circle cx="278" cy="84" r="9" fill="#f04e37"/><path d="M274 60H282V76H274z" fill="#211419"/></svg>
-<h3>Behind the scenes at real facilities</h3><p>Access to working production facilities, so you see how shows are made as well as hear about it.</p></article>
-<article><svg viewBox="0 0 360 230" aria-hidden="true"><path d="M0 0H360V230H0z" fill="#211419"/><path d="M40 44H214V136H112L76 168V136H40z" fill="#fff"/><path d="M146 92H320V178H286V208L250 178H146z" fill="#f04e37"/><path d="M62 66H190V74H62zM62 84H134V92H62z" fill="#211419"/><path d="M168 118H298V126H168zM168 138H262V146H168z" fill="#fff"/></svg>
-<h3>Direct conversations</h3><p>Time to ask your own questions of the people shaping the content audiences watch around the world.</p></article>
-</div></div></section>
-
-<section class="band red"><div class="in split">
-<div><h2>What we plan to cover</h2><p>This is a proposed outline. The final schedule and speakers will be announced here.</p></div>
-<dl>
-<div><dt>Development</dt><dd>How ideas are pitched, bought and shaped into series.</dd></div>
-<div><dt>Production</dt><dd>How a show moves from script to set, and who does what.</dd></div>
-<div><dt>Post-production</dt><dd>How editing, sound and finishing turn footage into episodes.</dd></div>
-<div><dt>Streaming and distribution</dt><dd>How shows reach audiences in the US and internationally.</dd></div>
-</dl></div></section>
-
-<section class="band sky" id="audience"><div class="in split">
-<div><h2>Made for people who work in media</h2></div>
-<dl>
-<div><dt>Television</dt><dd>For professionals who want a closer view of how Los Angeles makes TV.</dd></div>
-<div><dt>Streaming</dt><dd>For teams working on series, originals and platforms.</dd></div>
-<div><dt>Media</dt><dd>For professionals across the wider business of making and sharing content.</dd></div>
-</dl></div></section>
-
-<section class="band" id="speakers"><div class="in">
-<div class="lead"><h2>Meet the speakers</h2><p>Industry executives and the people behind the shows will take these seats. Names will be announced here.</p></div>
-<svg class="stage" viewBox="0 0 1200 370" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Four director's chairs under stage lights"><defs><linearGradient id="sb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".36"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/></linearGradient></defs><path d="M0 0H1200V370H0z" fill="#2d1c23"/><path d="M0 280H1200V370H0z" fill="#5a3d42"/><path d="M0 14H1200V22H0z" fill="#7b6a70"/><g transform="translate(150 0)"><path d="M-26 58H26L120 318H-120z" fill="url(#sb)"/><path d="M-4 20H4V40H-4zM-22 36H22L28 58H-28z" fill="#7b6a70"/><path d="M-30 58H30V64H-30z" fill="#fff2dc"/><ellipse cy="318" rx="112" ry="16" fill="#f04e37"/><path d="M-44 178H44V206H-44zM-50 244H50V256H-50z" fill="#fff"/><path d="M-50 170H-43V318H-50zM43 170H50V318H43z" fill="#170d11"/><path d="M-46 258L46 318M46 258L-46 318" stroke="#170d11" stroke-width="6"/></g><g transform="translate(450 0)"><path d="M-26 58H26L120 318H-120z" fill="url(#sb)"/><path d="M-4 20H4V40H-4zM-22 36H22L28 58H-28z" fill="#7b6a70"/><path d="M-30 58H30V64H-30z" fill="#fff2dc"/><ellipse cy="318" rx="112" ry="16" fill="#bfe3f0"/><path d="M-44 178H44V206H-44zM-50 244H50V256H-50z" fill="#fff"/><path d="M-50 170H-43V318H-50zM43 170H50V318H43z" fill="#170d11"/><path d="M-46 258L46 318M46 258L-46 318" stroke="#170d11" stroke-width="6"/></g><g transform="translate(750 0)"><path d="M-26 58H26L120 318H-120z" fill="url(#sb)"/><path d="M-4 20H4V40H-4zM-22 36H22L28 58H-28z" fill="#7b6a70"/><path d="M-30 58H30V64H-30z" fill="#fff2dc"/><ellipse cy="318" rx="112" ry="16" fill="#f04e37"/><path d="M-44 178H44V206H-44zM-50 244H50V256H-50z" fill="#fff"/><path d="M-50 170H-43V318H-50zM43 170H50V318H43z" fill="#170d11"/><path d="M-46 258L46 318M46 258L-46 318" stroke="#170d11" stroke-width="6"/></g><g transform="translate(1050 0)"><path d="M-26 58H26L120 318H-120z" fill="url(#sb)"/><path d="M-4 20H4V40H-4zM-22 36H22L28 58H-28z" fill="#7b6a70"/><path d="M-30 58H30V64H-30z" fill="#fff2dc"/><ellipse cy="318" rx="112" ry="16" fill="#bfe3f0"/><path d="M-44 178H44V206H-44zM-50 244H50V256H-50z" fill="#fff"/><path d="M-50 170H-43V318H-50zM43 170H50V318H43z" fill="#170d11"/><path d="M-46 258L46 318M46 258L-46 318" stroke="#170d11" stroke-width="6"/></g></svg>
+<section class="sec soft" id="program"><h2>What we plan to cover</h2><p>This is a proposed outline. The final schedule will be announced here.</p>
+<div class="row" tabindex="0" role="region" aria-label="Program topics">
+<article class="card"><svg viewBox="0 0 372 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 0H372V250H0z" fill="#cfe9f3"/><path d="M214 40L330 66L290 246L172 220z" fill="#a9d0de"/><path d="M90 30H244V236H90z" fill="#fff"/><path d="M130 60H204V68H130zM112 92H222V99H112zM112 110H206V117H112zM142 138H192V145H142zM130 154H206V161H130zM130 170H190V177H130zM112 200H222V207H112z" fill="#1b1115"/><path d="M262 176L290 90L304 95L276 180L262 192z" fill="#cf3420"/></svg><div><h3>Development</h3><p>How ideas are pitched, bought and shaped into series.</p></div></article>
+<article class="card"><svg viewBox="0 0 372 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 0H372V250H0z" fill="#f26a52"/><path d="M84 104H288V222H84z" fill="#1b1115"/><path d="M82 92L278 34L286 62L90 120z" fill="#fff"/><path d="M112 83L140 75L164 98L136 106zM168 66L196 58L220 81L192 90zM224 50L252 42L276 65L248 73z" fill="#1b1115"/><path d="M84 104H288V128H84z" fill="#fff"/><path d="M104 104H132L118 128H90zM160 104H188L174 128H146zM216 104H244L230 128H202z" fill="#1b1115"/><path d="M102 156H270V160H102zM102 188H270V192H102zM182 160H186V188H182z" fill="#8d7c82"/></svg><div><h3>Production</h3><p>How a show moves from script to set, and who does what.</p></div></article>
+<article class="card"><svg viewBox="0 0 372 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 0H372V250H0z" fill="#1b1115"/><path d="M36 50H150V92H36zM156 50H236V92H156zM242 50H336V92H242z" fill="#f26a52"/><path d="M36 100H110V142H36zM116 100H290V142H116z" fill="#cfe9f3"/><path d="M36 150H336V200H36z" fill="#3a2b31"/><path d="M44 169V181M53 163V187M62 157V193M71 166V184M80 160V190M89 154V196M98 168V182M107 164V186M116 156V194M125 161V189M134 170V180M143 166V184M152 158V192M161 153V197M170 163V187M179 167V183M188 160V190M197 155V195M206 165V185M215 169V181M224 162V188M233 157V193M242 154V196M251 166V184M260 168V182M269 161V189M278 156V194M287 164V186M296 167V183M305 159V191M314 165V185M323 170V180M332 168V182" stroke="#ffcf9f" stroke-width="4" stroke-linecap="round"/><path d="M196 30H204V216H196zM188 26H212V38L200 48L188 38z" fill="#fff"/></svg><div><h3>Post-production</h3><p>How editing, sound and finishing turn footage into episodes.</p></div></article>
+<article class="card"><svg viewBox="0 0 372 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 0H372V250H0z" fill="#ffcf9f"/><circle cx="186" cy="125" r="88" fill="#cf3420"/><path d="M186 37V213M98 125H274M112 78Q186 108 260 78M112 172Q186 142 260 172M186 37Q112 125 186 213M186 37Q260 125 186 213" fill="none" stroke="#ffcf9f" stroke-width="4"/><circle cx="186" cy="125" r="38" fill="#fff"/><path d="M175 105L207 125L175 145z" fill="#1b1115"/></svg><div><h3>Streaming and distribution</h3><p>How shows reach audiences in the US and internationally.</p></div></article>
 </div></section>
-
-<section class="band dark" id="apply"><div class="in split">
-<div><h2>Apply for January 2027</h2><p>Fill in the form and press the button. Your email app opens with the application ready to send.</p>
-<p>You can also write to us at <a href="mailto:latvbootcamp@gmail.com">latvbootcamp@gmail.com</a>.</p>
-<dl class="facts">
+<section class="sec" id="apply"><h2>Apply for January 2027</h2><p>Fill in the form and press the button. Your email app opens with the application ready to send.</p>
+<div class="apply"><div class="box"><dl>
 <div><dt>When</dt><dd>January 2027. Exact dates to be announced.</dd></div>
 <div><dt>Where</dt><dd>Los Angeles, in person. Venue to be announced.</dd></div>
-<div><dt>Price</dt><dd>To be announced</dd></div>
-</dl></div>
-<form id="form">
+<div><dt>Price</dt><dd>To be announced</dd></div></dl>
+<p>Prefer to write? <a href="mailto:latvbootcamp@gmail.com">latvbootcamp@gmail.com</a></p></div>
+<div class="box"><form id="form">
 <label for="name">Full name</label><input id="name" name="name" autocomplete="name" required>
 <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required>
 <label for="work">Company and role</label><input id="work" name="work" autocomplete="organization-title" required>
 <label for="why">Why do you want to attend?</label><textarea id="why" name="why" rows="5" maxlength="1200" required></textarea>
-<button class="btn">Prepare my application</button>
+<button>Prepare my application</button>
 <p id="note" role="status"></p>
-</form>
-</div></section>
-<section class="band sky" id="faq"><div class="in split">
-<div><h2>Questions and answers</h2><p>Something else on your mind? Write to <a href="mailto:latvbootcamp@gmail.com">latvbootcamp@gmail.com</a>.</p></div>
+</form></div></div></section>
+<section class="sec" id="faq" style="padding-top:0"><h2>Questions and answers</h2>
 <div class="faq">
 <details open><summary>Who is the bootcamp for?</summary><p>Professionals working in television, streaming and media.</p></details>
 <details><summary>Is it online or in person?</summary><p>In person, in Los Angeles. Visiting real production facilities is part of the program.</p></details>
 <details><summary>When does it take place?</summary><p>January 2027. The exact dates will be posted on this page.</p></details>
 <details><summary>Who will I meet?</summary><p>Industry executives and people shaping the content audiences watch around the world. Speakers will be announced on this page.</p></details>
 <details><summary>How do I apply?</summary><p>Fill in the <a href="#apply">application form</a>, or write to us by email.</p></details>
-</div></div></section>
-<footer><b>LA TV Bootcamp</b><span>Los Angeles, California</span><a href="mailto:latvbootcamp@gmail.com">latvbootcamp@gmail.com</a><span>© 2027 LA TV Bootcamp</span></footer>
+</div></section>
+</main>
+<footer><span>© 2027 LA TV Bootcamp</span><span>Los Angeles, California</span><a href="mailto:latvbootcamp@gmail.com">latvbootcamp@gmail.com</a></footer>
 <script>
 {
 const f=document.getElementById('form');
