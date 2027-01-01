@@ -18,13 +18,14 @@ for(const id in forms)if(document.getElementById(id))mail(id,...forms[id]);
 {
 const bar=document.querySelector('.bar'),burger=bar.querySelector('.burger'),groups=[...bar.querySelectorAll('.g')];
 const set=(box,on)=>{box.classList.toggle('open',on);box.querySelector(':scope>button').setAttribute('aria-expanded',on)};
+const narrow=matchMedia('(max-width:860px)');
 const closeAll=()=>{groups.forEach(g=>set(g,false));set(bar,false)};
 groups.forEach(g=>{
-  g.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){groups.forEach(o=>set(o,o===g))}});
-  g.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')set(g,false)});
-  g.addEventListener('focusout',e=>{if(!g.contains(e.relatedTarget))set(g,false)});
+  g.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&!narrow.matches){groups.forEach(o=>set(o,o===g))}});
+  g.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&!narrow.matches)set(g,false)});
+  g.addEventListener('focusout',e=>{if(!narrow.matches&&!g.contains(e.relatedTarget))set(g,false)});
   g.querySelector('button').addEventListener('click',e=>{
-    const on=e.pointerType==='mouse'||!g.classList.contains('open');
+    const on=(e.pointerType==='mouse'&&!narrow.matches)||!g.classList.contains('open');
     groups.forEach(o=>set(o,o===g&&on));
   });
 });
