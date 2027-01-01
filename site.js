@@ -10,7 +10,6 @@ const mail=(id,note,what,make)=>{
   });
 };
 const forms={
-'form':['note','application',v=>['LA TV Bootcamp application: '+v('name'),['Name: '+v('name'),'Email: '+v('email'),'Company and role: '+v('work'),'','Why I want to attend:',v('why')]]],
 'contact-form':['c-note','message',v=>[v('subject'),['Name: '+v('name'),'Email: '+v('email'),'',v('message')]]],
 'host-form':['h-note','form',v=>['Host a bootcamp: '+v('company')+', '+v('city')+', '+v('state'),['Company: '+v('company'),'First name: '+v('first'),'Last name: '+v('last'),'Job title: '+v('title'),'Email: '+v('email'),'Company website: '+v('site'),'City and state to host in: '+v('city')+', '+v('state')]]]
 };
