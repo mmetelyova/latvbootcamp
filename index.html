@@ -63,7 +63,7 @@ textarea{resize:vertical}button{justify-self:start;margin-top:18px}
 .faq{max-width:820px;margin:44px auto 0}
 details{border-top:1px solid #c9c5c8}details:last-child{border-bottom:1px solid #c9c5c8}
 summary{font-size:21px;font-weight:600;letter-spacing:-.01em;padding:20px 0;cursor:pointer}details p{padding:0 0 22px}
-footer{background:var(--soft);color:var(--mute);font-size:14px;padding:26px max(22px,calc(50vw - 600px));display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+footer{border-top:1px solid #dcd8da;background:var(--soft);color:var(--mute);font-size:14px;padding:26px max(22px,calc(50vw - 600px));display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
 .ribs{position:relative;height:clamp(150px,19vw,250px);overflow:hidden}
 .rib{position:absolute;left:-4%;width:108%;overflow:hidden;white-space:nowrap;font-size:clamp(28px,4.2vw,58px);font-weight:600;letter-spacing:-.02em;line-height:1;padding:.36em 0}
 .rib>div{display:flex;width:max-content;animation:run 50s linear infinite}.r2>div{animation-direction:reverse}
@@ -71,19 +71,26 @@ footer{background:var(--soft);color:var(--mute);font-size:14px;padding:26px max(
 .r1{top:18%;background:#f26a52;transform:rotate(2.2deg)}.r2{bottom:18%;background:#1b1115;color:#fff;transform:rotate(-2.2deg)}
 .ribs:hover .rib>div{animation-play-state:paused}
 @keyframes run{to{transform:translateX(-50%)}}
+.touch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px clamp(40px,8vw,120px)}
+.touch>div>p{font-size:clamp(18px,1.6vw,21px);margin:26px 0 20px;max-width:28em}
+.touch h3{margin-bottom:10px}
+#contact-form input,#contact-form textarea{background:none;border:0;border-bottom:1px solid #86808a;border-radius:0;padding:10px 0;min-height:46px}
+#contact-form button{background:var(--ink);border-color:var(--ink)}#contact-form button:hover{background:#3d3236}
+#contact-form p{color:var(--mute);font-size:15px}
 #cities{padding-top:clamp(36px,4vw,60px)}
 .where{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:24px 48px;align-items:center}
 .where>div>p{font-size:clamp(18px,1.8vw,22px);color:var(--mute);margin-top:14px}
 .cities{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:26px;margin-top:36px}
 .cities h3{font-size:17px;letter-spacing:0;color:var(--mute);font-weight:500}.cities p{font-size:26px;font-weight:600;line-height:1.25;letter-spacing:-.01em;margin-top:4px}.cities span{font-size:17px;font-weight:400;letter-spacing:0}
 .map{width:100%;height:auto}.map text{font-size:30px;font-weight:650;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:9px;stroke-linejoin:round}
-@media(max-width:760px){.map text{font-size:46px}.where{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}.grid .tile{min-height:0}.tile svg{margin-top:28px}.apply{grid-template-columns:minmax(0,1fr)}nav div{overflow-x:auto}}
-@media(max-width:480px){.wide{display:none}nav div{padding:0 16px;gap:14px}}
+@media(max-width:760px){.map text{font-size:46px}.where,.touch{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}.grid .tile{min-height:0}.tile svg{margin-top:28px}.apply{grid-template-columns:minmax(0,1fr)}nav div{overflow-x:auto}}
+@media(max-width:860px){.wide{display:none}}
+@media(max-width:480px){nav div{padding:0 16px;gap:14px}}
 @media(prefers-reduced-motion:reduce){.rib>div{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div><a class="logo" href="#top">LA TV Bootcamp</a><a href="#program">Program</a><a class="wide" href="#audience">Who it's for</a><a class="wide" href="#speakers">Speakers</a><a class="wide" href="#cities">Cities</a><a href="#faq">Questions</a><a href="#apply">Apply</a></div></nav>
+<nav><div><a class="logo" href="#top">LA TV Bootcamp</a><a href="#program">Program</a><a class="wide" href="#audience">Who it's for</a><a class="wide" href="#speakers">Speakers</a><a class="wide" href="#cities">Cities</a><a href="#faq">Questions</a><a class="wide" href="#contact">Contact</a><a href="#apply">Apply</a></div></nav>
 <main id="top">
 <section class="full dark"><div class="txt"><h1>LA TV Bootcamp</h1><p>Learn television where television is made.<br>January 2027, Los Angeles.</p><div class="go"><a class="btn" href="#apply">Apply</a><a class="btn line" href="#program">See the program</a></div></div>
 <svg viewBox="0 0 1600 640" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A soundstage with a painted Los Angeles sunset, a studio camera and two chairs"><defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d93a3a"/><stop offset=".55" stop-color="#f7744f"/><stop offset="1" stop-color="#ffcf9f"/></linearGradient><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b3a40"/><stop offset="1" stop-color="#2a181d"/></linearGradient><clipPath id="bk"><path d="M330 70H1270V500H330z"/></clipPath><g id="palm"><path d="M-5 0C-2-70 4-130 0-200H8C14-130 10-70 9 0z"/><path d="M4-200C-20-232-58-228-76-190C-52-206-26-206 4-196C-30-196-52-172-54-140C-38-166-18-182 4-194C-2-176 2-154 14-138C14-160 12-180 6-194C28-184 46-166 54-140C58-172 38-194 8-197C38-206 62-204 84-186C68-226 30-234 6-201C10-224 0-240-18-248C-8-232-2-218 4-200z"/></g><g id="lamp"><path d="M-4-60H4V-20H-4z" fill="#7b6a70"/><path d="M-30-22H30L38 34H-38z" fill="#4a3840"/><path d="M8-22H30L38 34H12z" fill="#35262d"/><path d="M-44 34H44V44H-44z" fill="#fff2dc"/></g><g id="chair"><path d="M-46 0H46V30H-46zM-54 74H54V88H-54z" fill="#fff"/><path d="M-54-10H-46V154H-54zM46-10H54V154H46z" fill="#140c0f"/><path d="M-50 90L50 154M50 90L-50 154" stroke="#140c0f" stroke-width="7"/></g></defs>
@@ -157,17 +164,38 @@ footer{background:var(--soft);color:var(--mute);font-size:14px;padding:26px max(
 <details><summary>Who will I meet?</summary><p>Industry executives and people shaping the content audiences watch around the world. Speakers will be announced on this page.</p></details>
 <details><summary>How do I apply?</summary><p>Fill in the <a href="#apply">application form</a>, or write to us by email.</p></details>
 </div></section>
+<section class="sec soft" id="contact"><div class="touch">
+<div><h2>Have questions? Send us a message.</h2>
+<p>Does your company want to host a future LA TV Bootcamp in your city? Tell us about it.</p>
+<a class="btn" id="host" href="#contact-form">Host a bootcamp</a>
+<p>For anything else, use the form on this page or write to <a href="mailto:latvbootcamp@gmail.com">latvbootcamp@gmail.com</a>.</p></div>
+<form id="contact-form"><h3>Get in touch</h3>
+<label for="c-name">Full name</label><input id="c-name" name="name" autocomplete="name" required>
+<label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required>
+<label for="c-subject">Subject</label><input id="c-subject" name="subject" maxlength="120" required>
+<label for="c-message">Message</label><textarea id="c-message" name="message" rows="4" maxlength="1200" required></textarea>
+<button>Send a message</button>
+<p id="c-note" role="status">Your email app opens with the message ready to send.</p>
+</form></div></section>
 </main>
 <footer><span>© 2027 LA TV Bootcamp</span><span>Los Angeles, California</span><a href="mailto:latvbootcamp@gmail.com">latvbootcamp@gmail.com</a></footer>
 <script>
 {
-const f=document.getElementById('form');
-f.addEventListener('submit',e=>{
-  e.preventDefault();
-  const v=k=>f.elements[k].value.trim();
-  const body=['Name: '+v('name'),'Email: '+v('email'),'Company and role: '+v('work'),'','Why I want to attend:',v('why')].join('\r\n');
-  location.href='mailto:latvbootcamp@gmail.com?subject='+encodeURIComponent('LA TV Bootcamp application: '+v('name'))+'&body='+encodeURIComponent(body);
-  document.getElementById('note').textContent='Your application is not sent yet. Press Send in your email app. If no email opened, write to latvbootcamp@gmail.com.';
+const to='latvbootcamp@gmail.com';
+const mail=(id,note,what,make)=>{
+  const f=document.getElementById(id);
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const [subject,lines]=make(k=>f.elements[k].value.trim());
+    location.href='mailto:'+to+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(lines.join('\r\n'));
+    document.getElementById(note).textContent='Your '+what+' is not sent yet. Press Send in your email app. If no email opened, write to '+to+'.';
+  });
+};
+mail('form','note','application',v=>['LA TV Bootcamp application: '+v('name'),['Name: '+v('name'),'Email: '+v('email'),'Company and role: '+v('work'),'','Why I want to attend:',v('why')]]);
+mail('contact-form','c-note','message',v=>[v('subject'),['Name: '+v('name'),'Email: '+v('email'),'',v('message')]]);
+document.getElementById('host').addEventListener('click',()=>{
+  document.getElementById('c-subject').value='Hosting an LA TV Bootcamp in our city';
+  setTimeout(()=>document.getElementById('c-name').focus({preventScroll:true}),600);
 });
 }
 </script>
