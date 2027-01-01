@@ -19,7 +19,7 @@
 <style>
 :root{color-scheme:light;--ink:#1d1719;--soft:#f5f5f7;--red:#cf3420;--sky:#cfe9f3;--mute:#5f5a5c}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:60px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.47 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3,p,dl,dd{margin:0}
 h1,h2,h3{font-weight:650;letter-spacing:-.022em;line-height:1.07;text-wrap:balance}
@@ -30,10 +30,22 @@ a{color:inherit}
 svg{display:block}
 :focus-visible{outline:3px solid #2b7de9;outline-offset:3px}
 nav{position:sticky;top:0;z-index:5;background:rgb(255 255 255/.86);backdrop-filter:saturate(1.8) blur(18px);-webkit-backdrop-filter:saturate(1.8) blur(18px)}
-nav div{max-width:1040px;margin:auto;padding:0 20px;display:flex;justify-content:space-between;align-items:center;gap:8px 18px}
-nav a{font-size:14px;text-decoration:none;min-height:48px;display:flex;align-items:center;white-space:nowrap}
-nav a:hover{text-decoration:underline}
-nav .logo{font-weight:650;font-size:16px}
+.bar{max-width:1240px;margin:auto;padding:10px 20px;display:flex;align-items:center;gap:8px}
+.bar .logo{font-weight:650;font-size:18px;text-decoration:none;margin-right:auto;min-height:44px;display:flex;align-items:center;white-space:nowrap}
+.bar .btn{min-height:44px;font-size:15px;padding:0 22px;margin-left:8px}
+.menu{display:flex;gap:4px}.g{position:relative}
+.g>button,.burger{margin:0;min-height:44px;padding:0 20px;gap:12px;background:none;border-color:transparent;color:var(--ink);font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.01em;white-space:nowrap}
+.bar svg{width:7px;height:7px;flex:none;transition:transform .2s}
+.g>button:hover,.g.open>button,.burger,.burger:hover{background:#1f1f20;border-color:#1f1f20;color:#fff}
+.g.open>button svg,.open>.burger svg{transform:rotate(180deg)}
+.g ul{list-style:none;margin:0;padding:18px 14px;position:absolute;top:calc(100% + 12px);left:0;min-width:265px;background:#1f1f20;box-shadow:0 0 0 1px rgb(255 255 255/.16),0 18px 40px rgb(0 0 0/.3);border-radius:26px;visibility:hidden;opacity:0;transform:translateY(-6px);transition:opacity .18s,transform .18s,visibility .18s}
+.g:last-child ul{left:auto;right:0}
+.g ul::before{content:"";position:absolute;inset:-14px 0 auto;height:14px}
+.g.open ul{visibility:visible;opacity:1;transform:none}
+.g li a{display:flex;align-items:center;gap:0;min-height:46px;padding:0 14px;color:#fff;text-decoration:none;font-size:18px;white-space:nowrap}
+.g li svg{width:0;transition:width .15s,margin .15s}
+.g li a:hover,.g li a:focus-visible{color:#ff8a73}.g li a:hover svg,.g li a:focus-visible svg{width:8px;margin-right:10px}
+.burger{display:none}
 .full,.tile{position:relative;overflow:hidden;display:flex;flex-direction:column;text-align:center;margin-bottom:12px}
 .txt{padding:clamp(44px,5vw,68px) 22px 0;position:relative}
 .txt p{font-size:clamp(19px,2vw,26px);line-height:1.25;margin:12px auto 0;max-width:30em;text-wrap:balance}
@@ -83,14 +95,18 @@ footer{border-top:1px solid #dcd8da;background:var(--soft);color:var(--mute);fon
 .cities{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:26px;margin-top:36px}
 .cities h3{font-size:17px;letter-spacing:0;color:var(--mute);font-weight:500}.cities p{font-size:26px;font-weight:600;line-height:1.25;letter-spacing:-.01em;margin-top:4px}.cities span{font-size:17px;font-weight:400;letter-spacing:0}
 .map{width:100%;height:auto}.map text{font-size:30px;font-weight:650;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:9px;stroke-linejoin:round}
-@media(max-width:760px){.map text{font-size:46px}.where,.touch{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}.grid .tile{min-height:0}.tile svg{margin-top:28px}.apply{grid-template-columns:minmax(0,1fr)}nav div{overflow-x:auto}}
-@media(max-width:860px){.wide{display:none}}
-@media(max-width:480px){nav div{padding:0 16px;gap:14px}}
-@media(prefers-reduced-motion:reduce){.rib>div{animation:none}html{scroll-behavior:auto}}
+@media(max-width:760px){.map text{font-size:46px}.where,.touch{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}.grid .tile{min-height:0}.tile svg{margin-top:28px}.apply{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.burger{display:inline-flex}
+.menu{display:none;position:absolute;top:calc(100% + 6px);left:12px;right:12px;background:#1f1f20;border-radius:26px;padding:20px 12px;max-height:calc(100vh - 90px);overflow:auto}
+.open>.menu{display:block}
+.g>button{display:none}.g ul{position:static;visibility:visible;opacity:1;transform:none;padding:4px 6px;background:none;min-width:0}.g ul::before{display:none}
+.g+.g{border-top:1px solid #444;margin-top:8px;padding-top:8px}}
+@media(max-width:400px){.bar{padding:10px 14px;gap:4px}.bar .logo{font-size:16px}.bar .btn,.burger{padding:0 15px}.bar .btn{margin-left:2px}}
+@media(prefers-reduced-motion:reduce){.bar *{transition:none!important}.rib>div{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div><a class="logo" href="#top">LA TV Bootcamp</a><a href="#program">Program</a><a class="wide" href="#audience">Who it's for</a><a class="wide" href="#speakers">Speakers</a><a class="wide" href="#cities">Cities</a><a href="#faq">Questions</a><a class="wide" href="#contact">Contact</a><a href="#apply">Apply</a></div></nav>
+<nav aria-label="Main"><div class="bar"><a class="logo" href="#top">LA TV Bootcamp</a><button type="button" class="burger" aria-expanded="false" aria-controls="menu">Menu<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M10 0V7.5A2.5 2.5 0 0 1 7.5 10H0z" fill="currentColor"/></svg></button><div class="menu" id="menu"><div class="g"><button type="button" aria-expanded="false" aria-controls="m1">Program<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M10 0V7.5A2.5 2.5 0 0 1 7.5 10H0z" fill="currentColor"/></svg></button><ul id="m1"><li><a href="#program"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M10 0V7.5A2.5 2.5 0 0 1 7.5 10H0z" fill="currentColor"/></svg>What we cover</a></li><li><a href="#inside"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M10 0V7.5A2.5 2.5 0 0 1 7.5 10H0z" fill="currentColor"/></svg>Inside the facilities</a></li><li><a href="#speakers"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M10 0V7.5A2.5 2.5 0 0 1 7.5 10H0z" fill="currentColor"/></svg>Speakers</a></li><li><a href="#audience"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M10 0V7.5A2.5 2.5 0 0 1 7.5 10H0z" fill="currentColor"/></svg>Who it's for</a></li></ul></div><div class="g"><button type="button" aria-expanded="false" aria-controls="m2">Partner with us<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M10 0V7.5A2.5 2.5 0 0 1 7.5 10H0z" fill="currentColor"/></svg></button><ul id="m2"><li><a href="#contact-form" data-host><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M10 0V7.5A2.5 2.5 0 0 1 7.5 10H0z" fill="currentColor"/></svg>Host a bootcamp</a></li><li><a href="#cities"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M10 0V7.5A2.5 2.5 0 0 1 7.5 10H0z" fill="currentColor"/></svg>Cities</a></li></ul></div><div class="g"><button type="button" aria-expanded="false" aria-controls="m3">Help<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M10 0V7.5A2.5 2.5 0 0 1 7.5 10H0z" fill="currentColor"/></svg></button><ul id="m3"><li><a href="#faq"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M10 0V7.5A2.5 2.5 0 0 1 7.5 10H0z" fill="currentColor"/></svg>Questions and answers</a></li><li><a href="#contact"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M10 0V7.5A2.5 2.5 0 0 1 7.5 10H0z" fill="currentColor"/></svg>Contact us</a></li></ul></div></div><a class="btn" href="#apply">Apply</a></div></nav>
 <main id="top">
 <section class="full dark"><div class="txt"><h1>LA TV Bootcamp</h1><p>Learn television where television is made.<br>January 2027, Los Angeles.</p><div class="go"><a class="btn" href="#apply">Apply</a><a class="btn line" href="#program">See the program</a></div></div>
 <svg viewBox="0 0 1600 640" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A soundstage with a painted Los Angeles sunset, a studio camera and two chairs"><defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d93a3a"/><stop offset=".55" stop-color="#f7744f"/><stop offset="1" stop-color="#ffcf9f"/></linearGradient><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b3a40"/><stop offset="1" stop-color="#2a181d"/></linearGradient><clipPath id="bk"><path d="M330 70H1270V500H330z"/></clipPath><g id="palm"><path d="M-5 0C-2-70 4-130 0-200H8C14-130 10-70 9 0z"/><path d="M4-200C-20-232-58-228-76-190C-52-206-26-206 4-196C-30-196-52-172-54-140C-38-166-18-182 4-194C-2-176 2-154 14-138C14-160 12-180 6-194C28-184 46-166 54-140C58-172 38-194 8-197C38-206 62-204 84-186C68-226 30-234 6-201C10-224 0-240-18-248C-8-232-2-218 4-200z"/></g><g id="lamp"><path d="M-4-60H4V-20H-4z" fill="#7b6a70"/><path d="M-30-22H30L38 34H-38z" fill="#4a3840"/><path d="M8-22H30L38 34H12z" fill="#35262d"/><path d="M-44 34H44V44H-44z" fill="#fff2dc"/></g><g id="chair"><path d="M-46 0H46V30H-46zM-54 74H54V88H-54z" fill="#fff"/><path d="M-54-10H-46V154H-54zM46-10H54V154H46z" fill="#140c0f"/><path d="M-50 90L50 154M50 90L-50 154" stroke="#140c0f" stroke-width="7"/></g></defs>
@@ -167,7 +183,7 @@ footer{border-top:1px solid #dcd8da;background:var(--soft);color:var(--mute);fon
 <section class="sec soft" id="contact"><div class="touch">
 <div><h2>Have questions? Send us a message.</h2>
 <p>Does your company want to host a future LA TV Bootcamp in your city? Tell us about it.</p>
-<a class="btn" id="host" href="#contact-form">Host a bootcamp</a>
+<a class="btn" data-host href="#contact-form">Host a bootcamp</a>
 <p>For anything else, use the form on this page or write to <a href="mailto:latvbootcamp@gmail.com">latvbootcamp@gmail.com</a>.</p></div>
 <form id="contact-form"><h3>Get in touch</h3>
 <label for="c-name">Full name</label><input id="c-name" name="name" autocomplete="name" required>
@@ -193,10 +209,28 @@ const mail=(id,note,what,make)=>{
 };
 mail('form','note','application',v=>['LA TV Bootcamp application: '+v('name'),['Name: '+v('name'),'Email: '+v('email'),'Company and role: '+v('work'),'','Why I want to attend:',v('why')]]);
 mail('contact-form','c-note','message',v=>[v('subject'),['Name: '+v('name'),'Email: '+v('email'),'',v('message')]]);
-document.getElementById('host').addEventListener('click',()=>{
+document.querySelectorAll('[data-host]').forEach(a=>a.addEventListener('click',()=>{
   document.getElementById('c-subject').value='Hosting an LA TV Bootcamp in our city';
   setTimeout(()=>document.getElementById('c-name').focus({preventScroll:true}),600);
+}));
+}
+{
+const bar=document.querySelector('.bar'),burger=bar.querySelector('.burger'),groups=[...bar.querySelectorAll('.g')];
+const set=(box,on)=>{box.classList.toggle('open',on);box.querySelector(':scope>button').setAttribute('aria-expanded',on)};
+const closeAll=()=>{groups.forEach(g=>set(g,false));set(bar,false)};
+groups.forEach(g=>{
+  g.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){groups.forEach(o=>set(o,o===g))}});
+  g.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')set(g,false)});
+  g.addEventListener('focusout',e=>{if(!g.contains(e.relatedTarget))set(g,false)});
+  g.querySelector('button').addEventListener('click',e=>{
+    const on=e.pointerType==='mouse'||!g.classList.contains('open');
+    groups.forEach(o=>set(o,o===g&&on));
+  });
 });
+burger.addEventListener('click',()=>set(bar,!bar.classList.contains('open')));
+bar.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeAll));
+addEventListener('keydown',e=>{if(e.key==='Escape'){const b=bar.querySelector('.g.open>button')||(bar.classList.contains('open')&&burger);closeAll();if(b)b.focus()}});
+addEventListener('pointerdown',e=>{if(!bar.contains(e.target))closeAll()});
 }
 </script>
 </body></html>
