@@ -90,3 +90,15 @@ footer{border-top:1px solid #dcd8da;background:var(--soft);color:var(--mute);fon
 .hint{color:var(--mute);font-size:15px}
 @media(max-width:860px){.host{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.pair{grid-template-columns:minmax(0,1fr)}}
+#hosts{padding-top:0}
+.logos{list-style:none;margin:44px 0 0;padding:4px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.logos::-webkit-scrollbar{display:none}
+.logos li{flex:0 0 calc((100% - 64px)/5);scroll-snap-align:start}
+.logos a{display:flex;align-items:center;justify-content:center;gap:12px;height:120px;border:1.5px dashed #a9a3a7;border-radius:22px;color:var(--mute);text-decoration:none;font-weight:550;text-align:center}
+.logos a:hover{border-color:var(--red);color:var(--red)}
+.logos svg{width:30px;height:30px;fill:currentColor;flex:none}
+.arrows{display:flex;gap:12px;justify-content:center;margin-top:26px}
+.arrows button{margin:0;width:50px;min-height:50px;padding:0;justify-content:center;background:none;border-color:var(--ink);color:var(--ink)}
+.arrows button:hover{background:var(--ink);border-color:var(--ink);color:#fff}.arrows svg{width:22px}
+@media(max-width:1000px){.logos li{flex-basis:calc((100% - 32px)/3)}}
+@media(max-width:600px){.logos li{flex-basis:72%}}
