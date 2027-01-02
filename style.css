@@ -127,3 +127,13 @@ footer{border-top:1px solid #dcd8da;background:var(--soft);color:var(--mute);fon
 .steps ol{margin:0;padding:0;list-style:none;counter-reset:n;display:grid;gap:30px}.steps li{counter-increment:n;display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:18px}
 .steps li::before{content:counter(n);grid-row:span 2;width:52px;height:52px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:22px;font-weight:650}
 .steps b{font-size:clamp(21px,2vw,26px);font-weight:600;letter-spacing:-.01em;line-height:1.2}.steps span{color:var(--mute)}
+.photo{isolation:isolate;color:#fff;background:#1b1115}
+.photo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.photo::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgb(20 10 13/.86),rgb(20 10 13/.6) 34%,rgb(20 10 13/0) 72%)}
+.hero{min-height:clamp(600px,86vh,900px)}.hero>img{object-position:72% 100%}
+.hero::before{background:linear-gradient(rgb(27 12 14/.9),rgb(27 12 14/.62) 40%,rgb(27 12 14/0) 78%)}
+.studio{min-height:clamp(560px,58vw,860px)}.studio>img{object-position:50% 100%}
+.studio::before{background:linear-gradient(rgb(8 10 12/.94),rgb(8 10 12/.7) 26%,rgb(8 10 12/0) 58%)}
+.low>img{object-position:50% 78%}
+.card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+@media(max-width:760px){.grid .tile.photo{min-height:460px}}
