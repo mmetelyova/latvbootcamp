@@ -56,3 +56,13 @@ if(days.length){
   draw();
 }
 }
+{
+const box=document.querySelector('.shots');
+if(box){
+  const pics=[...box.querySelectorAll('img')];
+  let at=0;
+  const go=d=>{pics[at].classList.remove('cur');at=(at+d+pics.length)%pics.length;pics[at].classList.add('cur')};
+  box.querySelector('.prev').addEventListener('click',()=>go(-1));
+  box.querySelector('.next').addEventListener('click',()=>go(1));
+}
+}
