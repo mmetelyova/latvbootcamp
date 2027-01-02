@@ -47,3 +47,25 @@ if(list){
   document.querySelector('.next').addEventListener('click',()=>go(1));
 }
 }
+{
+const days=[...document.querySelectorAll('.days>li')],now=document.querySelector('.now span');
+if(days.length){
+  let wait=false;
+  const draw=()=>{
+    wait=false;
+    const y=innerHeight*.5,box=days.map(d=>d.getBoundingClientRect());
+    let n=1;
+    days.forEach((d,i)=>{
+      const on=box[i].top+50<y;
+      if(on)n=i+1;
+      d.classList.toggle('on',on);
+      d.style.setProperty('--f',Math.min(1,Math.max(0,(y-box[i].top)/box[i].height)));
+    });
+    now.textContent=n;
+  };
+  const ask=()=>{if(!wait){wait=true;requestAnimationFrame(draw)}};
+  addEventListener('scroll',ask,{passive:true});
+  addEventListener('resize',ask);
+  draw();
+}
+}
