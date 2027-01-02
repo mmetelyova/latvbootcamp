@@ -165,5 +165,4 @@ footer{border-top:1px solid #dcd8da;background:var(--soft);color:var(--mute);fon
 .com h2{font-size:clamp(40px,5.2vw,68px);margin:14px 0 26px}.com p{font-size:clamp(18px,1.6vw,20px);color:var(--mute);margin-top:16px;max-width:31em}.com .cl{font-size:15px;margin:0}
 .com>img{display:block;width:100%;height:auto;border-radius:30px}
 .join{display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px;margin-top:34px}.join .btn{min-height:54px;padding:0 28px;font-size:18px;font-weight:600}
-.dots{display:flex}.dots span{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:var(--ink);color:#fff;border:3px solid #fff;box-shadow:0 0 0 2px var(--btn);margin-left:-8px}.dots span:first-child{margin-left:2px}.dots svg{width:20px;fill:currentColor}
 @media(max-width:900px){.com{grid-template-columns:minmax(0,1fr)}}
