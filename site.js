@@ -35,19 +35,6 @@ addEventListener('keydown',e=>{if(e.key==='Escape'){const b=bar.querySelector('.
 addEventListener('pointerdown',e=>{if(!bar.contains(e.target))closeAll()});
 }
 {
-const list=document.getElementById('logos');
-if(list){
-  const go=dir=>{
-    const step=list.children[1].offsetLeft-list.children[0].offsetLeft,end=list.scrollWidth-list.clientWidth;
-    const n=Math.max(1,Math.floor(list.clientWidth/step)-1);
-    const to=dir>0?(list.scrollLeft>=end-4?0:list.scrollLeft+n*step):(list.scrollLeft<=4?end:list.scrollLeft-n*step);
-    list.scrollTo({left:to,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
-  };
-  document.querySelector('.prev').addEventListener('click',()=>go(-1));
-  document.querySelector('.next').addEventListener('click',()=>go(1));
-}
-}
-{
 const days=[...document.querySelectorAll('.days>li')],now=document.querySelector('.now span');
 if(days.length){
   let wait=false;
