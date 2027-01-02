@@ -69,7 +69,7 @@ footer{border-top:1px solid #dcd8da;background:var(--soft);color:var(--mute);fon
 .rib{position:absolute;left:-4%;width:108%;overflow:hidden;white-space:nowrap;font-size:clamp(28px,4.2vw,58px);font-weight:600;letter-spacing:-.02em;line-height:1;padding:.36em 0}
 .rib>div{display:flex;width:max-content;animation:run 50s linear infinite}.r2>div{animation-direction:reverse}
 .rib b{font-weight:inherit;margin-right:.55em}.rib b::after{content:"";display:inline-block;width:.34em;height:.34em;border-radius:50%;background:currentColor;margin-left:.55em;vertical-align:.13em}
-.r1{top:18%;background:#f26a52;transform:rotate(2.2deg)}.r2{bottom:18%;background:#1b1115;color:#fff;transform:rotate(-2.2deg)}
+.r1{top:18%;background:var(--btn);transform:rotate(2.2deg)}.r2{bottom:18%;background:#1b1115;color:#fff;transform:rotate(-2.2deg)}
 .ribs:hover .rib>div{animation-play-state:paused}
 @keyframes run{to{transform:translateX(-50%)}}
 .touch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px clamp(40px,8vw,120px)}
