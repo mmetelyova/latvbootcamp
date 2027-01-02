@@ -161,3 +161,9 @@ footer{border-top:1px solid #dcd8da;background:var(--soft);color:var(--mute);fon
 @keyframes tick{to{transform:translateX(calc(-100%/3))}}
 @media(max-width:760px){.nh{display:block}.nh p{padding-top:14px}}
 @media(prefers-reduced-motion:reduce){.tick{animation:none;width:auto;padding:0 22px}.tick ul{flex-wrap:wrap}.tick ul+ul{display:none}}
+.gain{list-style:none;margin:clamp(36px,4vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gain li{background:var(--soft);border-radius:26px;padding:32px 32px 38px}
+.gain svg{width:58px;height:58px;padding:15px;border-radius:50%;background:var(--btn);fill:none;stroke:var(--ink);stroke-width:1.800;stroke-linecap:round;stroke-linejoin:round}
+.gain h3{font-size:clamp(23px,2vw,27px);line-height:1.15;margin-top:30px}.gain p{margin-top:12px;color:var(--mute);font-size:18px}
+@media(max-width:960px){.gain{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.gain{grid-template-columns:minmax(0,1fr)}.gain li{padding:26px 24px 30px}.gain h3{margin-top:22px}}
